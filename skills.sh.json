@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "REM",
+      "description": "Set up REM, a local cited notebook of people, projects and decisions, and answer questions from it with sources.",
+      "skills": ["co-rem"]
+    }
+  ]
+}
