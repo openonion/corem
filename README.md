@@ -117,6 +117,26 @@ model processing and background work and obtains approval before running it.
 </p>
 </details>
 
+## Use with Meta Muse / Muse Code and Manus Cue
+
+This skill requires the ConnectOnion CLI described in [Install](#install).
+
+**Meta Muse / Muse Code**
+
+Paste the folder link below into Muse chat and ask it to install the skill. Or run these commands.
+
+```bash
+git clone https://github.com/openonion/corem.git
+mkdir -p ~/.muse/skills
+cp -R corem/skills/co-rem ~/.muse/skills/
+```
+
+**Manus Cue**
+
+Go to **Settings → Skills → Add → Import from GitHub** and paste the folder URL below. Choose the folder containing `SKILL.md` to avoid “SKILL.md not found in zip file”.
+
+- `co-rem` · <https://github.com/openonion/corem/tree/main/skills/co-rem>
+
 ## More
 
 <details>
