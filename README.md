@@ -36,10 +36,10 @@ or skill for you.
 
 ```text
 Install REM from https://github.com/openonion/corem for this coding agent.
-Read its README and skills/co-rem/SKILL.md, install the required ConnectOnion
+Read its README and skills/co-rem/SKILL.md, install the latest ConnectOnion
 CLI, and use the native plugin if supported or the standalone skill otherwise.
-Reuse existing installations. Guide me through setup, and ask me before
-reading private sources or enabling scheduled updates.
+If any of it is already installed, update it to the latest. Guide me through
+setup, and ask me before reading private sources or enabling scheduled updates.
 ```
 
 <details>
@@ -72,10 +72,10 @@ npx skills add openonion/corem
 
 #### ConnectOnion CLI
 
-All three entry points need the CLI:
+All three entry points need the latest ConnectOnion CLI:
 
 ```bash
-pip install --upgrade connectonion
+pip install --upgrade --pre connectonion
 ```
 
 Start a new conversation, then tell your agent: **"Set up my memory."**
