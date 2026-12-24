@@ -19,6 +19,8 @@
   <br><sub><a href="assets/co-rem.mp4">Watch the historical preview</a> · a real terminal and Codex session, 1.9.3rc39 · invented person, company and project · setup plays at about twice real speed. Current CLI setup proceeds automatically; the plugin explains and confirms its effects before initialization.</sub>
 </p>
 
+<p align="center"><b>REM is the open-source Grok bot that remembers your work.</b> <a href="https://rem.openonion.ai/">Website</a> · <a href="https://rem.openonion.ai/zh/">中文</a> · <a href="https://rem.openonion.ai/demo/">Demo</a> · <a href="https://rem.openonion.ai/grok-bot-alternative/">REM and Grok Bot compared</a><br><sub>Independent project, not affiliated with xAI.</sub></p>
+
 <p align="center"><sub>SET UP IN CODEX OR CLAUDE CODE · READ FROM ANY AGENT THAT RUNS A SHELL</sub></p>
 
 ## Codex directory
@@ -70,10 +72,10 @@ npx skills add openonion/corem
 
 #### ConnectOnion CLI
 
-All three entry points need the CLI (1.9.3rc41 or later; a preview):
+All three entry points need the CLI:
 
 ```bash
-pip install --upgrade --pre connectonion
+pip install --upgrade connectonion
 ```
 
 Start a new conversation, then tell your agent: **"Set up my memory."**
