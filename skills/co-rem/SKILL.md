@@ -21,9 +21,10 @@ just the exit code. A command can succeed and still report a skipped step.
 
 ## 1. Install or update ConnectOnion
 
-co rem needs **connectonion 1.9.3rc41 or later** (a preview). Find the
-interpreter (`python3 --version`; on Windows `py -3 --version`) and the current
-version (`co --version`), then update through whatever installed it:
+Always use the **latest ConnectOnion**, previews included. Find the interpreter
+(`python3 --version`; on Windows `py -3 --version`) and check whether the CLI is
+already there (`co --version`), then install it, or update it through whatever
+installed it:
 
 ```bash
 pip install --upgrade --pre connectonion
@@ -31,9 +32,9 @@ pip install --upgrade --pre connectonion
 uv tool upgrade connectonion --prerelease allow
 ```
 
-Compare versions with PEP 440 ordering, not alphabetically. Reuse an existing
-compatible installation. Follow the host's permission flow when a command needs
-network or home-directory access. Report a denied operation and the required
+Update an existing installation in place instead of adding a second one. Follow
+the host's permission flow when a command needs network or home-directory
+access. Report a denied operation and the required
 user action. Installation alone does not authorize source reading or setup.
 
 ## 2. Set up memory
